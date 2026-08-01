@@ -1,0 +1,74 @@
+{
+  "title": "Solar One",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect Solar One",
+        "description": "Enter the API token and one or two Wi-Fi dongle serial numbers.",
+        "data": {
+          "name": "Name",
+          "base_url": "API server address",
+          "token_id": "Token ID",
+          "wifi_sn_1": "Wi-Fi dongle serial number 1",
+          "wifi_sn_2": "Wi-Fi dongle serial number 2 (optional)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Unable to connect to Solar One or invalid device data.",
+      "invalid_auth": "Solar One rejected the token."
+    },
+    "abort": {
+      "already_configured": "These Solar One dongles are already configured."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "ac_power": {
+        "name": "AC power"
+      },
+      "yield_today": {
+        "name": "Energy today"
+      },
+      "yield_total": {
+        "name": "Total energy"
+      },
+      "battery_soc": {
+        "name": "Battery level"
+      },
+      "battery_power": {
+        "name": "Battery power"
+      },
+      "grid_export_power": {
+        "name": "Grid export power"
+      },
+      "grid_export_energy": {
+        "name": "Grid export energy"
+      },
+      "grid_import_energy": {
+        "name": "Grid import energy"
+      },
+      "pv1_power": {
+        "name": "PV1 power"
+      },
+      "pv2_power": {
+        "name": "PV2 power"
+      },
+      "pv3_power": {
+        "name": "PV3 power"
+      },
+      "pv4_power": {
+        "name": "PV4 power"
+      },
+      "inverter_status": {
+        "name": "Inverter status"
+      },
+      "battery_status": {
+        "name": "Battery status"
+      },
+      "last_upload": {
+        "name": "Last Solar One upload"
+      }
+    }
+  }
+}
